@@ -17,6 +17,7 @@ public class SecurityConfig {
                 .requestMatchers("/api/delivery/**").permitAll()
                 .anyRequest().authenticated()
             );
+
         return http.build();
     }
 }
